@@ -5,21 +5,21 @@
 class Gitdir < Formula
   desc "Download specific directories from GitHub repositories at lightning speed."
   homepage "https://github.com/Ameen-Sha-Cheerangan/GitDir"
-  version "1.2.0"
+  version "1.2.1"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.0/gitdir_Darwin_x86_64.tar.gz"
-      sha256 "44ae0a32385311fd2ed906e8ca72f0a46915c560f2d7236b471e938e111a56b9"
+      url "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.1/gitdir_Darwin_x86_64.tar.gz"
+      sha256 "1b254e7b8d789e1326155290ca5644037f12ac63063f057b37333ae931bd0937"
 
       def install
         bin.install "gitdir"
       end
     end
     on_arm do
-      url "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.0/gitdir_Darwin_arm64.tar.gz"
-      sha256 "3b6bcc072818cdfc1f75a7be7377aa9bb9df39aad5f1782ebdefcf0d2c17f0fd"
+      url "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.1/gitdir_Darwin_arm64.tar.gz"
+      sha256 "fec284f717708cf386b3c23819583654b809662edd48b937fe5a56941f011f7d"
 
       def install
         bin.install "gitdir"
@@ -30,8 +30,8 @@ class Gitdir < Formula
   on_linux do
     on_intel do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.0/gitdir_Linux_x86_64.tar.gz"
-        sha256 "004cd3abb158fefde2603dc9491ae39db5ce211858592b358c8ca461f541ac72"
+        url "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.1/gitdir_Linux_x86_64.tar.gz"
+        sha256 "462eb10472702d7e67ac0760e442a5fdab4c78e2a1b7a4878a3aa77a98ea16de"
 
         def install
           bin.install "gitdir"
@@ -40,8 +40,8 @@ class Gitdir < Formula
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        url "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.0/gitdir_Linux_arm64.tar.gz"
-        sha256 "3586d0f955e1fd979ef5c75c6f90c03253cfc24ce961c724d0ff5dd1fbf9bee7"
+        url "https://github.com/Ameen-Sha-Cheerangan/GitDir/releases/download/v1.2.1/gitdir_Linux_arm64.tar.gz"
+        sha256 "302068da5b932ff2130a0d2bf66197685c2c98fb3a356a2ec935ac44a7163d51"
 
         def install
           bin.install "gitdir"
